@@ -1,18 +1,19 @@
 {
-  "name": "pynvml",
-  "version": "1.0.0",
-  "title": "مكتبة pynvml للغة APL",
-  "description": "مراقبة بطاقات NVIDIA. كلمات عربية للغة APL تلف حزمة pynvml.",
-  "entry": "pynvml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nvidia-ml-py"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pynvml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pynvml"
+ "name": "pynvml",
+ "version": "1.0.0",
+ "title": "مكتبة pynvml للغة APL",
+ "description": "مراقبة بطاقات NVIDIA. كلمات عربية للغة APL تلف حزمة pynvml.",
+ "entry": "pynvml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nvidia-ml-py"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pynvml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pynvml",
+ "package": "pynvml"
 }
